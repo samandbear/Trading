@@ -1,0 +1,2 @@
+# Trading
+thoughts on trading
